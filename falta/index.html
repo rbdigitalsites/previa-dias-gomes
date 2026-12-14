@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>O que falta · Dias Gomes</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F5F6FB">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Manrope:wght@500;600;700;800&display=swap">
+<style>
+:root {
+  --fundo: #F5F6FB; --tinta: #141B33; --texto: #4B5470; --linha: #E2E6F0; --branco: #fff;
+  --rosa: #C5408F; --rosa-claro: #F8E6F0; --turquesa: #3BBAD1; --tq-claro: #E3F5F9;
+  --petroleo: #1A5F6C; --zap: #1FA855; --zap-claro: #E4F6EA; --ambar: #B7791F; --ambar-claro: #FDF3E1;
+  --serif: "Fraunces", Georgia, serif; --sans: "Manrope", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 500 16px/1.55 var(--sans); color: var(--tinta); background: var(--fundo); padding-bottom: 120px; }
+a { color: var(--rosa); font-weight: 700; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 18px; }
+header { padding: 26px 0 6px; }
+header img { height: 34px; width: auto; display: block; }
+h1 { font: 600 clamp(1.8rem, 6vw, 2.5rem)/1.08 var(--serif); letter-spacing: -.02em; margin: 18px 0 10px; }
+h1 em, h2 em { color: var(--rosa); font-style: italic; font-weight: 500; }
+.lead { color: var(--texto); margin: 0 0 6px; }
+.como { display: grid; gap: 8px; margin: 18px 0 8px; padding: 0; list-style: none; }
+.como li { background: var(--branco); border: 1px solid var(--linha); border-radius: 16px; padding: 10px 14px; font-size: .92rem; color: var(--texto); display: flex; gap: 10px; align-items: flex-start; }
+.como b { color: var(--tinta); }
+.como span.n { flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--rosa-claro); color: var(--rosa); font: 800 .8rem/24px var(--sans); text-align: center; }
+
+.abas { position: sticky; top: 0; z-index: 5; background: rgba(245,246,251,.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); padding: 12px 0; margin-top: 14px; border-bottom: 1px solid var(--linha); }
+.abas .wrap { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+.abas button { font: 800 .98rem var(--sans); border: 1px solid var(--linha); background: var(--branco); color: var(--tinta); padding: 12px 10px; border-radius: 999px; cursor: pointer; display: flex; justify-content: center; align-items: center; gap: 8px; }
+.abas button[aria-selected="true"] { background: var(--tinta); color: #fff; border-color: var(--tinta); }
+.abas button { white-space: nowrap; }
+@media (max-width: 440px) { .abas .longo { display: none; } }
+.abas .cont { font: 800 .72rem var(--sans); background: var(--rosa-claro); color: var(--rosa); border-radius: 999px; padding: 2px 8px; }
+.abas button[aria-selected="true"] .cont { background: rgba(255,255,255,.16); color: #fff; }
+
+main { padding-top: 18px; }
+.painel[hidden] { display: none; }
+.grupo-tit { font: 800 .74rem var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--petroleo); margin: 26px 0 10px; display: flex; align-items: center; gap: 10px; }
+.grupo-tit::after { content: ""; flex: 1; height: 1px; background: var(--linha); }
+.grupo-tit:first-child { margin-top: 4px; }
+
+.item { background: var(--branco); border: 1px solid var(--linha); border-radius: 20px; padding: 16px 16px 14px; margin-bottom: 12px; transition: border-color .2s, box-shadow .2s; }
+.item.ok { border-color: #BfE6CB; }
+.item.ajuste { border-color: #F1D3A3; }
+.item .topo { display: flex; gap: 10px; align-items: flex-start; }
+.item .ic { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-size: 15px; background: var(--fundo); }
+.item.ok .ic { background: var(--zap-claro); }
+.item.ajuste .ic { background: var(--ambar-claro); }
+.item h3 { font: 700 1.04rem/1.3 var(--sans); margin: 3px 0 0; }
+.item .tipo { display: inline-block; font: 800 .64rem var(--sans); letter-spacing: .1em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-bottom: 4px; }
+.tipo.aprovar { background: var(--rosa-claro); color: var(--rosa); }
+.tipo.mandar { background: var(--tq-claro); color: var(--petroleo); }
+.tipo.fazer { background: #EEF0F7; color: var(--tinta); }
+.tipo.pergunta { background: var(--ambar-claro); color: var(--ambar); }
+.item .desc { color: var(--texto); font-size: .93rem; margin: 8px 0 0; }
+.item .desc ul { margin: 6px 0 0; padding-left: 18px; }
+.item .desc li { margin: 2px 0; }
+.item .links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.item .links a { font-size: .84rem; text-decoration: none; border: 1px solid var(--rosa-claro); background: #FDF7FA; padding: 6px 12px; border-radius: 999px; }
+.aviso { margin-top: 10px; background: var(--ambar-claro); color: #7A5212; border-radius: 12px; padding: 8px 12px; font-size: .86rem; font-weight: 600; }
+.opcoes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.opcoes button { font: 700 .9rem var(--sans); border: 1.5px solid var(--linha); background: var(--branco); color: var(--tinta); padding: 9px 14px; border-radius: 999px; cursor: pointer; }
+.opcoes button[aria-pressed="true"] { background: var(--tinta); border-color: var(--tinta); color: #fff; }
+.opcoes button.pos[aria-pressed="true"] { background: var(--zap); border-color: var(--zap); }
+.opcoes button.aj[aria-pressed="true"] { background: var(--ambar); border-color: var(--ambar); }
+textarea { width: 100%; margin-top: 10px; font: 500 16px/1.45 var(--sans); color: var(--tinta); border: 1.5px solid var(--linha); border-radius: 14px; padding: 10px 12px; min-height: 46px; resize: vertical; background: #FBFBFE; }
+textarea:focus { outline: none; border-color: var(--turquesa); background: #fff; }
+
+.livre { background: linear-gradient(135deg, #FDF7FA, #F1FAFC); }
+
+.barra { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; background: rgba(255,255,255,.96); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-top: 1px solid var(--linha); padding: 10px 0 calc(10px + env(safe-area-inset-bottom)); }
+.barra .wrap { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: center; }
+.prog { font-size: .8rem; color: var(--texto); }
+.prog b { color: var(--tinta); }
+.prog .trilho { height: 6px; background: var(--linha); border-radius: 999px; margin-top: 5px; overflow: hidden; }
+.prog .trilho i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--rosa), var(--turquesa)); border-radius: 999px; transition: width .3s; }
+.prog .salvo { color: var(--zap); font-weight: 700; }
+.enviar { font: 800 .95rem var(--sans); border: 0; background: var(--zap); color: #fff; padding: 13px 18px; border-radius: 999px; cursor: pointer; display: flex; align-items: center; gap: 8px; white-space: nowrap; box-shadow: 0 10px 24px -12px rgba(31,168,85,.8); }
+.enviar svg { width: 18px; height: 18px; }
+
+.fim { text-align: center; color: var(--texto); font-size: .86rem; margin: 30px 0 0; }
+.fim button { font: 700 .86rem var(--sans); background: none; border: 0; color: var(--texto); text-decoration: underline; cursor: pointer; padding: 6px; }
+
+dialog { border: 0; border-radius: 22px; padding: 0; width: min(560px, calc(100% - 28px)); max-height: 86vh; box-shadow: 0 30px 80px -20px rgba(20,27,51,.45); }
+dialog::backdrop { background: rgba(20,27,51,.45); }
+dialog .cx { padding: 20px; display: grid; gap: 12px; }
+dialog h2 { font: 600 1.4rem var(--serif); margin: 0; }
+dialog pre { white-space: pre-wrap; word-break: break-word; font: 500 .86rem/1.5 var(--sans); background: var(--fundo); border-radius: 14px; padding: 12px; margin: 0; max-height: 42vh; overflow: auto; }
+dialog .bts { display: grid; gap: 8px; }
+dialog .bts button { font: 800 .95rem var(--sans); border: 1.5px solid var(--linha); background: #fff; color: var(--tinta); padding: 12px; border-radius: 999px; cursor: pointer; }
+dialog .bts .zap { background: var(--zap); border-color: var(--zap); color: #fff; }
+dialog small { color: var(--texto); }
+  .item input.login { display: block; width: 100%; box-sizing: border-box; margin-top: 8px; padding: 10px 12px; font: inherit; font-size: 16px; border: 1px solid #ddd; border-radius: 10px; background: #fff; }
+  details.pronto { margin: 16px 0 4px; background: #F1FAF4; color: #1F5133; border-radius: 14px; padding: 12px 14px; }
+  details.pronto summary { font-weight: 700; cursor: pointer; }
+  details.pronto ul { margin: 10px 0 2px; padding-left: 18px; display: grid; gap: 8px; line-height: 1.45; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="../img/logo-dias-gomes-horizontal.png" alt="Fisioterapia Dias Gomes">
+    <h1>Ju, quase lá! Agora <em>falta pouco.</em></h1>
+    <p class="lead">Coloquei tudo o que você mandou no site e no app. Aqui ficou só o que ainda depende de você, separado em <b>Site</b> e <b>App da clínica</b>.</p>
+    <details class="pronto"><summary>✅ O que já ficou pronto com o seu retorno</summary>
+      <ul>
+        <li><b>Site:</b> Body Harmony “pra ajudar no emagrecimento ou na definição muscular”, musculação “com acompanhamento de personal”, as histórias de 95 e 94 anos reescritas e a logo original, bem mais nítida.</li>
+        <li><b>Atendimento em casa:</b> no site e na agenda online, a pessoa não escolhe mais o horário. Ela manda o endereço, os melhores períodos e o que está sentindo. Chega no seu painel como pedido, com o botão “Mandar horários e valor” já com a mensagem pronta.</li>
+        <li><b>Horários de 2027</b> da equipe no painel (Estefani, Gabriela, você, Felipe e Thalita).</li>
+        <li><b>Fim de ano</b> bloqueado na agenda: fechado 24, 25, 26 e 31/12, de 1º a 9/01, e o recesso da Thalita de 18/12 a 15/01.</li>
+        <li><b>Financeiro:</b> fixo por mês da Estefani (R$ 2.000 a partir de janeiro) e do Felipe (R$ 1.650), somados no repasse do mês. Musculação R$ 450 e R$ 650 com R$ 50 de desconto pagando em dia. Domiciliar fica em R$ 150, e você muda o valor em cada cobrança.</li>
+        <li><b>Nota fiscal:</b> código 04.08.02 (municipal 04.08.02.001) e NBS 123019200 guardados.</li>
+        <li><b>Avaliação:</b> o 10-CS entrou com a soma automática, e o Beck e o Inventário Breve de Dor ficam com o seu modelo.</li>
+        <li><b>Logo:</b> o PDF original, com todas as versões salvas em alta.</li>
+      </ul>
+    </details>
+    <ul class="como">
+      <li><span class="n">1</span><span>Em cada item, toca numa opção (<b>Aprovo</b>, <b>Quero ajustar</b>, <b>Já mandei</b>…) e, se quiser, escreve o que mudaria.</span></li>
+      <li><span class="n">2</span><span>Tudo fica <b>salvo sozinho neste celular</b>. Abriu de novo pelo mesmo link, está tudo lá.</span></li>
+      <li><span class="n">3</span><span>Quando quiser, toca em <b>Enviar no WhatsApp</b>: a mensagem vai pronta pra mim. Pode mandar aos poucos.</span></li>
+    </ul>
+  </header>
+</div>
+<nav class="abas" role="tablist">
+  <div class="wrap">
+    <button type="button" role="tab" id="aba-site" aria-controls="p-site" aria-selected="true">Site <span class="cont" id="c-site"></span></button>
+    <button type="button" role="tab" id="aba-app" aria-controls="p-app" aria-selected="false">App<span class="longo"> da clínica</span> <span class="cont" id="c-app"></span></button>
+  </div>
+</nav>
+<main class="wrap">
+  <section class="painel" id="p-site" role="tabpanel" aria-labelledby="aba-site"></section>
+  <section class="painel" id="p-app" role="tabpanel" aria-labelledby="aba-app" hidden></section>
+  <p class="fim">Dúvida em algum item? Me manda um áudio, é só dizer o número.<br><button type="button" id="limpar">Apagar minhas respostas deste celular</button></p>
+</main>
+
+<div class="barra">
+  <div class="wrap">
+    <div class="prog"><b id="p-num">0 de 0</b> respondidos <span class="salvo" id="salvo"></span><div class="trilho"><i id="p-bar"></i></div></div>
+    <button class="enviar" type="button" id="enviar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3Z"/></svg>Enviar no WhatsApp</button>
+  </div>
+</div>
+
+<dialog id="janela">
+  <div class="cx">
+    <h2>Sua mensagem</h2>
+    <small>Confere e escolhe como mandar. No WhatsApp, é só escolher a nossa conversa.</small>
+    <pre id="texto"></pre>
+    <div class="bts">
+      <button class="zap" type="button" id="ir-zap">Abrir no WhatsApp</button>
+      <button type="button" id="copiar">Copiar texto</button>
+      <button type="button" id="fechar">Voltar</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  "use strict";
+  var PREVIA = "https://robasidev.github.io/previa-dias-gomes/";
+  var PAINEL = "https://agenda.fisioterapiadiasgomes.com.br/painel/";
+
+  /* tipos: aprovar · mandar · fazer · pergunta (com opções próprias) */
+  var OP = {
+    aprovar: [["Aprovo", "pos"], ["Quero ajustar", "aj"]],
+    mandar: [["Já mandei", "pos"], ["Vou mandar", ""], ["Não tenho", "aj"]],
+    fazer: [["Feito", "pos"], ["Preciso de ajuda", "aj"]]
+  };
+  var ROT = { aprovar: "Pra aprovar", mandar: "Pra mandar", fazer: "Pra fazer", pergunta: "Pergunta" };
+  var ICONE = { aprovar: "👀", mandar: "📎", fazer: "📌", pergunta: "💬" };
+
+  var DADOS = {
+    site: [
+      { grupo: "Pra aprovar" },
+      { id: "s-final3", t: "aprovar", titulo: "Página inicial com os ajustes de 11/12",
+        desc: "Ficou assim:<ul><li><b>Body Harmony:</b> “Eletroestimulação pra ajudar no emagrecimento ou na definição muscular.”</li><li><b>Força com segurança:</b> “Musculação terapêutica com acompanhamento de personal.”</li><li><b>95 anos:</b> “A escada de casa impedia de sair pra fazer fisioterapia. O atendimento foi em casa, e hoje ela sobe a escada.”</li><li><b>94 anos:</b> “Passava o dia sentada. Foram 4 anos de fisioterapia em casa pra se manter ativa, ganhar força e prevenir quedas.”</li><li><b>Em casa:</b> “Como o valor da sessão depende do endereço, você manda o endereço primeiro e a gente responde com os horários livres e o valor.”</li></ul>Com o seu ok, eu coloco o site novo no ar no endereço oficial.",
+        links: [["Ver a página", PREVIA + "final/"], ["Ver o bloco Em casa", PREVIA + "final/#em-casa"]], ph: "Algo pra ajustar?" },
+
+      { grupo: "Pra mandar quando puder" },
+      { id: "s-94anos", t: "mandar", titulo: "Fotos e vídeos da paciente de 94 anos", desc: "A família já autorizou, então vão direto pra história dela no site e no Instagram." },
+      { id: "s-michael", t: "mandar", titulo: "Foto nova do Michael", desc: "Se não tiver agora, fica a de hoje, que já está boa." },
+
+      { grupo: "Pra fazer no seu WhatsApp" },
+      { id: "s-zap", t: "fazer", titulo: "Colar as mensagens automáticas que você aprovou",
+        desc: "Se ainda não trocou: no WhatsApp Business, <b>Ferramentas comerciais › Mensagem de saudação</b> pra primeira e <b>Respostas rápidas</b> pra da Silvia." + "<div class=\"aviso\" style=\"background:#F1FAF4;color:#1F5133\"><b>Saudação (chega sozinha):</b><br>Olá! Bem-vindo(a) ao atendimento da Fisioterapia Dias Gomes 😉 Nosso atendimento é particular (não atendemos convênio), na clínica do Limão ou na sua casa. Como podemos ajudar você hoje? Enquanto isso, que tal conhecer um pouco do trabalho da clínica? www.instagram.com/fisioterapiadiasgomes</div><div class=\"aviso\" style=\"background:#F1FAF4;color:#1F5133\"><b>Resposta da Silvia:</b><br>Olá, tudo bem? Que bom receber sua mensagem! Meu nome é Silvia, sou assistente da Fisioterapia Dias Gomes e estou à disposição pra ajudar em tudo que precisar. Antes de seguirmos, me conta duas coisas: como você conheceu a Fisioterapia Dias Gomes? E o que está acontecendo que te fez buscar fisioterapia?</div>" }
+    ],
+    app: [
+      { grupo: "Pra fazer no painel" },
+      { id: "a-audio", t: "fazer", titulo: "Gravar o áudio do mapeamento funcional",
+        desc: "Em <b>Ajustes › App do paciente › Explicações prontas › Mapeamento funcional</b>, toca em gravar e fala como você explica pro paciente. Se quiser vídeo, cola o link do YouTube (não listado) no mesmo lugar.",
+        links: [["Abrir o painel", PAINEL]] },
+
+      { grupo: "Pra combinar" },
+      { id: "a-equipe", t: "pergunta", titulo: "Quando você quer começar com a equipe?",
+        desc: "O mês de teste começa quando a equipe passar a usar. Me fala o dia que eu deixo a senha de cada um pronta e te mando um passo a passo curto pra passar pra eles.",
+        opcoes: ["Na volta do recesso (11/01)", "Antes (escrevo o dia)"], ph: "Que dia?" },
+      { id: "a-asaas", t: "pergunta", titulo: "Código do Asaas",
+        desc: "Recebi o seu login. Na hora em que eu entrar, o Asaas manda um código pro seu WhatsApp. Me fala um horário em que você está com o celular por perto que eu conecto na hora.",
+        opcoes: ["Hoje (escrevo o horário)", "Outro dia (escrevo)"], ph: "Dia e horário" },
+
+      { grupo: "Pergunta" },
+      { id: "a-online", t: "pergunta", titulo: "Mapeamento pelo site só nos seus horários?",
+        desc: "Com os horários de 2027, o mapeamento que o paciente marca sozinho pelo site aparece só <b>seg, qua e sex, das 8h às 12h</b>, com você. Fica assim?",
+        opcoes: ["Fica assim", "A Gabriela também faz o mapeamento", "Quero outros horários (escrevo)"], ph: "Quais horários?" },
+
+      { grupo: "Pra mandar quando puder" },
+      { id: "a-modelos", t: "mandar", titulo: "Seus modelos do Beck e do Inventário Breve de Dor", desc: "Só pra eu conferir se a soma do sistema bate com a sua folha." }
+    ]
+  };
+
+  var CHAVE = "dg-falta-juliana-v1";
+  var R = {};
+  try { R = JSON.parse(localStorage.getItem(CHAVE) || "{}") || {}; } catch (e) { R = {}; }
+  var LOGIN = {}; /* login e senha do Asaas: só na memória, nunca no localStorage */
+  var tSalvo;
+  function salvar() {
+    try { localStorage.setItem(CHAVE, JSON.stringify(R)); } catch (e) {}
+    var s = document.getElementById("salvo"); s.textContent = "· salvo ✓";
+    clearTimeout(tSalvo); tSalvo = setTimeout(function () { s.textContent = ""; }, 1800);
+    contar();
+  }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function opcoes(it) {
+    if (it.t === "pergunta") return (it.opcoes || []).map(function (o) { return [o, ""]; });
+    return OP[it.t] || [];
+  }
+  function respondido(it) { var r = R[it.id] || {}; if (it.login && LOGIN.email && LOGIN.senha) return true; return !!(r.op || (r.nota && r.nota.trim())); }
+  function estado(it) {
+    var r = R[it.id] || {};
+    if (!r.op) return respondido(it) ? "ok" : "";
+    var o = opcoes(it).filter(function (x) { return x[0] === r.op; })[0];
+    return o && o[1] === "aj" ? "ajuste" : "ok";
+  }
+
+  function desenhar(qual) {
+    var n = 0;
+    document.getElementById("p-" + qual).innerHTML = DADOS[qual].map(function (it) {
+      if (it.intro) return '<p style="margin:16px 2px 4px;font-size:1rem;line-height:1.5">' + it.intro + "</p>";
+      if (it.grupo) return '<h2 class="grupo-tit">' + it.grupo + "</h2>";
+      n++;
+      var r = R[it.id] || {}, ops = opcoes(it);
+      var h = '<article class="item ' + (it.t === "livre" ? "livre " : "") + estado(it) + '" data-id="' + it.id + '">' +
+        '<div class="topo"><span class="ic" aria-hidden="true">' + (it.t === "livre" ? "💡" : ICONE[it.t]) + "</span><div>" +
+        (it.t !== "livre" ? '<span class="tipo ' + it.t + '">' + n + " · " + ROT[it.t] + "</span>" : "") +
+        "<h3>" + it.titulo + "</h3></div></div>" +
+        (it.desc ? '<div class="desc">' + it.desc + "</div>" : "") +
+        (it.aviso ? '<div class="aviso">' + it.aviso + "</div>" : "") +
+        (it.links ? '<div class="links">' + it.links.map(function (l) { return '<a href="' + l[1] + '" target="_blank" rel="noopener">' + l[0] + " ↗</a>"; }).join("") + "</div>" : "") +
+        (ops.length ? '<div class="opcoes">' + ops.map(function (o) { return '<button type="button" class="' + o[1] + '" aria-pressed="' + (r.op === o[0]) + '" data-op="' + esc(o[0]) + '">' + o[0] + "</button>"; }).join("") + "</div>" : "") +
+        (it.login ? '<input class="login" type="email" data-campo="email" autocomplete="off" placeholder="E-mail do login do Asaas" aria-label="E-mail do login do Asaas" value="' + esc(LOGIN.email || "") + '">' +
+          '<input class="login" type="password" data-campo="senha" autocomplete="off" placeholder="Senha do Asaas" aria-label="Senha do Asaas" value="' + esc(LOGIN.senha || "") + '">' : "") +
+        '<textarea rows="' + (it.t === "livre" ? 4 : 1) + '" placeholder="' + esc(it.ph || "Comentário (opcional)") + '" aria-label="Comentário sobre: ' + esc(it.titulo.replace(/<[^>]+>/g, "")) + '">' + esc(r.nota || "") + "</textarea>" +
+        "</article>";
+      return h;
+    }).join("");
+  }
+
+  function itens(qual) { return DADOS[qual].filter(function (x) { return x.id && x.t !== "livre"; }); }
+  function contar() {
+    var tot = 0, feitos = 0;
+    ["site", "app"].forEach(function (q) {
+      var l = itens(q), f = l.filter(respondido).length;
+      document.getElementById("c-" + q).textContent = f + "/" + l.length;
+      tot += l.length; feitos += f;
+    });
+    document.getElementById("p-num").textContent = feitos + " de " + tot;
+    document.getElementById("p-bar").style.width = (tot ? feitos / tot * 100 : 0) + "%";
+  }
+
+  function achar(id) {
+    var a = null; ["site", "app"].forEach(function (q) { DADOS[q].forEach(function (x) { if (x.id === id) a = x; }); }); return a;
+  }
+  document.querySelector("main").addEventListener("click", function (e) {
+    var b = e.target.closest(".opcoes button"); if (!b) return;
+    var card = b.closest(".item"), id = card.getAttribute("data-id"), op = b.getAttribute("data-op");
+    R[id] = R[id] || {};
+    R[id].op = R[id].op === op ? "" : op;
+    R[id].quando = new Date().toISOString();
+    card.querySelectorAll(".opcoes button").forEach(function (x) { x.setAttribute("aria-pressed", x.getAttribute("data-op") === R[id].op); });
+    card.className = "item " + (achar(id).t === "livre" ? "livre " : "") + estado(achar(id));
+    salvar();
+    if (R[id].op && (b.classList.contains("aj") || /\((escrevo|explico)/.test(op))) card.querySelector("textarea").focus();
+  });
+  var tDig;
+  document.querySelector("main").addEventListener("input", function (e) {
+    if (e.target.classList.contains("login")) {
+      LOGIN[e.target.getAttribute("data-campo")] = e.target.value;
+      var c = e.target.closest(".item"); c.className = "item " + estado(achar(c.getAttribute("data-id"))); contar(); return;
+    }
+    if (e.target.tagName !== "TEXTAREA") return;
+    var card = e.target.closest(".item"), id = card.getAttribute("data-id");
+    R[id] = R[id] || {}; R[id].nota = e.target.value; R[id].quando = new Date().toISOString();
+    clearTimeout(tDig); tDig = setTimeout(function () {
+      card.className = "item " + (achar(id).t === "livre" ? "livre " : "") + estado(achar(id)); salvar();
+    }, 400);
+    e.target.style.height = "auto"; e.target.style.height = e.target.scrollHeight + 2 + "px";
+  });
+
+  /* abas */
+  function aba(qual) {
+    ["site", "app"].forEach(function (q) {
+      document.getElementById("aba-" + q).setAttribute("aria-selected", q === qual);
+      document.getElementById("p-" + q).hidden = q !== qual;
+    });
+    try { history.replaceState(null, "", "#" + qual); } catch (e) {}
+  }
+  document.getElementById("aba-site").addEventListener("click", function () { aba("site"); window.scrollTo(0, document.querySelector(".abas").offsetTop); });
+  document.getElementById("aba-app").addEventListener("click", function () { aba("app"); window.scrollTo(0, document.querySelector(".abas").offsetTop); });
+
+  /* mensagem */
+  function limpa(s) { return s.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim(); }
+  function mensagem() {
+    var d = new Date(), linhas = ["*O que falta · Juliana* (" + d.toLocaleDateString("pt-BR") + ")"], faltam = 0;
+    [["site", "🌐 *SITE*"], ["app", "📱 *APP DA CLÍNICA*"]].forEach(function (par) {
+      var n = 0, bloco = [];
+      DADOS[par[0]].forEach(function (it) {
+        if (!it.id) return;
+        if (it.t !== "livre") n++;
+        var r = R[it.id] || {}, nota = (r.nota || "").trim();
+        if (it.login && (LOGIN.email || LOGIN.senha)) nota = ("Login: " + (LOGIN.email || "").trim() + "\nSenha: " + (LOGIN.senha || "") + (nota ? "\n" + nota : ""));
+        if (!r.op && !nota) { if (it.t !== "livre") faltam++; return; }
+        var cab = it.t === "livre" ? "💡 " + limpa(it.titulo) : n + ". " + limpa(it.titulo);
+        bloco.push(cab + (r.op ? " → *" + r.op + "*" : "") + (nota ? "\n   ↳ " + nota.replace(/\n+/g, "\n   ") : ""));
+      });
+      if (bloco.length) linhas.push("", par[1], bloco.join("\n"));
+    });
+    if (linhas.length === 1) linhas.push("", "(ainda não respondi nenhum item)");
+    if (faltam) linhas.push("", "Ainda sem resposta: " + faltam + " " + (faltam === 1 ? "item" : "itens") + ".");
+    return linhas.join("\n");
+  }
+  var dlg = document.getElementById("janela");
+  document.getElementById("enviar").addEventListener("click", function () {
+    document.getElementById("texto").textContent = mensagem();
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
+  });
+  document.getElementById("fechar").addEventListener("click", function () { dlg.close ? dlg.close() : dlg.removeAttribute("open"); });
+  document.getElementById("ir-zap").addEventListener("click", function () {
+    location.href = "https://api.whatsapp.com/send?text=" + encodeURIComponent(mensagem());
+  });
+  document.getElementById("copiar").addEventListener("click", function () {
+    var b = this, t = mensagem();
+    var ok = function () { b.textContent = "Copiado ✓"; setTimeout(function () { b.textContent = "Copiar texto"; }, 1800); };
+    if (navigator.clipboard) navigator.clipboard.writeText(t).then(ok, function () { selecionar(); });
+    else selecionar();
+    function selecionar() { var s = getSelection(), rg = document.createRange(); rg.selectNodeContents(document.getElementById("texto")); s.removeAllRanges(); s.addRange(rg); document.execCommand("copy"); ok(); }
+  });
+  document.getElementById("limpar").addEventListener("click", function () {
+    if (!confirm("Apagar todas as respostas deste celular?")) return;
+    R = {}; salvar(); desenhar("site"); desenhar("app"); contar();
+  });
+
+  desenhar("site"); desenhar("app"); contar();
+  document.querySelectorAll("textarea").forEach(function (t) { if (t.value) { t.style.height = t.scrollHeight + 2 + "px"; } });
+  aba(location.hash === "#app" ? "app" : "site");
+})();
+</script>
+</body>
+</html>
