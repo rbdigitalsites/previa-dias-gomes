@@ -120,6 +120,7 @@ dialog small { color: var(--texto); }
         <li><b>Nota fiscal:</b> código 04.08.02 (municipal 04.08.02.001) e NBS 123019200 guardados.</li>
         <li><b>Avaliação:</b> o 10-CS entrou com a soma automática, e o Beck e o Inventário Breve de Dor ficam com o seu modelo.</li>
         <li><b>Logo:</b> o PDF original, com todas as versões salvas em alta.</li>
+        <li><b>Asaas conectado:</b> no Financeiro aparecem o saldo, o extrato e o relatório do ano pro contador. Pix, TED, pagar conta e recarga saem pelo app, e você aprova com o código no app do Asaas. O que entrou no Asaas desde janeiro já entra sozinho no paciente certo; se algum não achar o paciente, aparece um aviso pra você escolher de quem é.</li>
       </ul>
     </details>
     <ul class="como">
@@ -201,9 +202,9 @@ dialog small { color: var(--texto); }
       { id: "a-equipe", t: "pergunta", titulo: "Quando você quer começar com a equipe?",
         desc: "O mês de teste começa quando a equipe passar a usar. Me fala o dia que eu deixo a senha de cada um pronta e te mando um passo a passo curto pra passar pra eles.",
         opcoes: ["Na volta do recesso (11/01)", "Antes (escrevo o dia)"], ph: "Que dia?" },
-      { id: "a-asaas", t: "pergunta", titulo: "Código do Asaas",
-        desc: "Recebi o seu login. Na hora em que eu entrar, o Asaas manda um código pro seu WhatsApp. Me fala um horário em que você está com o celular por perto que eu conecto na hora.",
-        opcoes: ["Hoje (escrevo o horário)", "Outro dia (escrevo)"], ph: "Dia e horário" },
+      { id: "a-michael", t: "pergunta", titulo: "O Michael também vai usar a conta do Asaas pelo app?",
+        desc: "Pra ele ver o saldo e fazer Pix, TED, conta e recarga pelo app, ele precisa de um acesso próprio, com senha dele. Toda saída continua precisando da aprovação com o código no app do Asaas.",
+        opcoes: ["Sim, cria o acesso dele", "Por enquanto só eu"], ph: "Algum detalhe?" },
 
       { grupo: "Pergunta" },
       { id: "a-online", t: "pergunta", titulo: "Quando o mapeamento pelo site passa pros horários de 2027?",
