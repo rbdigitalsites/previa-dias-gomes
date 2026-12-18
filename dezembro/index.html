@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fechando dezembro · Dias Gomes</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F5F6FB">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Manrope:wght@500;600;700;800&display=swap">
+<style>
+:root {
+  --fundo: #F5F6FB; --tinta: #141B33; --texto: #4B5470; --linha: #E2E6F0; --branco: #fff;
+  --rosa: #C5408F; --rosa-claro: #F8E6F0; --turquesa: #3BBAD1; --tq-claro: #E3F5F9;
+  --petroleo: #1A5F6C; --zap: #1FA855; --zap-claro: #E4F6EA;
+  --serif: "Fraunces", Georgia, serif; --sans: "Manrope", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 500 16px/1.55 var(--sans); color: var(--tinta); background: var(--fundo); padding-bottom: 130px; }
+a { color: var(--rosa); font-weight: 700; }
+.wrap { max-width: 640px; margin: 0 auto; padding: 0 16px; }
+header { padding: 26px 0 4px; }
+header img { height: 34px; width: auto; display: block; }
+h1 { font: 600 clamp(1.8rem, 7vw, 2.4rem)/1.08 var(--serif); letter-spacing: -.02em; margin: 18px 0 10px; }
+h1 em, h2 em { color: var(--rosa); font-style: italic; font-weight: 500; }
+.lead { color: var(--texto); margin: 0 0 18px; }
+.bloco { background: var(--branco); border: 1px solid var(--linha); border-radius: 22px; padding: 18px 18px 16px; margin-bottom: 14px; }
+.bloco.feito { border-color: #BFE6CB; }
+.etq { display: inline-block; font: 800 .66rem var(--sans); letter-spacing: .12em; text-transform: uppercase; padding: 3px 9px; border-radius: 999px; background: var(--rosa-claro); color: var(--rosa); }
+.etq.tq { background: var(--tq-claro); color: var(--petroleo); }
+h2 { font: 600 1.4rem/1.15 var(--serif); margin: 10px 0 8px; }
+.bloco p { margin: 0 0 10px; color: var(--texto); }
+.bloco p b { color: var(--tinta); }
+.precos { list-style: none; padding: 0; margin: 4px 0 12px; display: grid; gap: 6px; }
+.precos li { display: flex; justify-content: space-between; gap: 10px; background: var(--fundo); border-radius: 12px; padding: 9px 12px; font-size: .95rem; }
+.precos b { white-space: nowrap; }
+.perg { font: 700 1rem/1.35 var(--sans); color: var(--tinta); margin: 14px 0 8px; }
+.opcoes { display: grid; gap: 8px; }
+.opcoes button { font: 700 .98rem var(--sans); text-align: left; border: 1.5px solid var(--linha); background: var(--branco); color: var(--tinta); padding: 13px 14px; border-radius: 14px; cursor: pointer; display: flex; gap: 10px; align-items: center; }
+.opcoes button::before { content: ""; flex: none; width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--linha); }
+.opcoes button[aria-pressed="true"] { border-color: var(--rosa); background: var(--rosa-claro); }
+.opcoes button[aria-pressed="true"]::before { border: 5px solid var(--rosa); }
+textarea, input[type=text] { width: 100%; margin-top: 8px; font: 500 16px/1.4 var(--sans); padding: 11px 12px; border: 1.5px solid var(--linha); border-radius: 12px; background: var(--branco); color: var(--tinta); }
+textarea { min-height: 84px; resize: vertical; }
+[hidden] { display: none !important; }
+.obs { font-size: .86rem; color: var(--texto); margin-top: 10px; }
+.rodape { position: fixed; left: 0; right: 0; bottom: 0; background: rgba(245,246,251,.96); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-top: 1px solid var(--linha); padding: 12px 0 calc(12px + env(safe-area-inset-bottom)); }
+.rodape button { width: 100%; font: 800 1.02rem var(--sans); border: 0; border-radius: 999px; padding: 15px; background: var(--zap); color: #fff; cursor: pointer; }
+.rodape button:disabled { background: #9AA3B8; cursor: default; }
+.rodape small { display: block; text-align: center; color: var(--texto); font-size: .8rem; margin-top: 6px; }
+.lista { margin: 4px 0 8px; padding-left: 20px; color: var(--texto); }
+.lista li { margin-bottom: 6px; }
+.lista b { color: var(--tinta); }
+.passos { background: var(--fundo); border-radius: 14px; padding: 12px 14px; margin: 8px 0 10px; font-size: .94rem; color: var(--texto); }
+.passos b { color: var(--tinta); }
+.sub { border-top: 1px solid var(--linha); margin-top: 14px; padding-top: 2px; }
+.frase { background: var(--tq-claro); color: var(--petroleo); border-radius: 14px; padding: 10px 12px; font-size: .94rem; margin: 6px 0 4px; }
+.fica { font-size: .84rem; color: var(--texto); margin: 8px 0 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img src="../img/logo-dias-gomes-horizontal.png" alt="Fisioterapia Dias Gomes"></header>
+
+  <h1>Fechando <em>dezembro</em></h1>
+  <p class="lead">Juliana, aqui é só aprovar ou vetar, com um toque em cada item. <b>Se não mexer, fica assim.</b> Responda o que quiser e, no fim, as respostas vão pra mim numa mensagem só no WhatsApp.</p>
+
+  <section class="bloco feito">
+    <span class="etq tq">1 · Já está no app</span>
+    <h2>Seu checklist de 16/12 <em>está feito</em></h2>
+    <ul class="lista">
+      <li>A evolução sai com <b>data, nome e CREFITO</b> de quem atendeu.</li>
+      <li><b>Backup automático</b> todo dia às 3h.</li>
+      <li><b>Nada apaga prontuário.</b> A guarda mínima é de 5 anos (COFFITO 414/2012).</li>
+      <li>Se um dia você parar de usar o app, <b>os dados ficam com você</b>: o backup abre num leitor que funciona sem internet.</li>
+      <li>Os contratos novos (termo de saúde, fisio e musculação) já estão prontos e entram no app quando eu publicar.</li>
+      <li><b>Bonificação da Estefani:</b> dá pra fazer. Quando quiser, me diz: conta por atendimento ou por paciente, quanto vale o bônus, se avaliação e domiciliar contam igual, quem confirma a presença e se falta do paciente conta.</li>
+    </ul>
+    <p class="fica">Aqui não precisa responder nada.</p>
+  </section>
+
+  <section class="bloco">
+    <span class="etq">2 · O que falta de você</span>
+    <h2>Três coisas <em>rápidas</em></h2>
+    <p class="perg">CREFITO e CREF de cada pessoa da equipe</p>
+    <div class="opcoes" data-q="registro" data-t="CREFITO/CREF da equipe">
+      <button type="button" data-v="mando agora">Mando agora</button>
+      <button type="button" data-v="eu mesma coloco em Ajustes › Equipe">Eu mesma coloco em Ajustes › Equipe</button>
+    </div>
+    <textarea data-para="registro" data-quando="mando agora" placeholder="Ex.: Gabriela, CREFITO 3/000000-F"></textarea>
+
+    <div class="sub">
+      <p class="perg">Senha do backup (Ajustes › Backup)</p>
+      <p>Só você cria. Sem ela, o backup fica guardado só com a minha chave de reserva.</p>
+      <div class="opcoes" data-q="backup" data-t="Senha do backup">
+        <button type="button" data-v="já criei">Já criei</button>
+        <button type="button" data-v="crio essa semana">Crio essa semana</button>
+        <button type="button" data-v="me ajuda a criar">Me ajuda a criar</button>
+      </div>
+    </div>
+
+    <div class="sub">
+      <p class="perg">Contrato do domiciliar</p>
+      <p>O contrato novo de fisioterapia que você escreveu em 17/12 fala do atendimento em casa (deslocamento, ambiente da casa, cuidador). Uso ele assim:</p>
+      <div class="opcoes" data-q="domiciliar" data-t="Contrato de fisio novo">
+        <button type="button" data-v="vale pra clínica e pra casa">Vale pra clínica e pra casa</button>
+        <button type="button" data-v="só pro domiciliar; na clínica fica o de 14/12">Só pro domiciliar. Na clínica fica o de 14/12</button>
+        <button type="button" data-v="mando outro texto">Mando outro texto</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco">
+    <span class="etq">3 · Conversas do WhatsApp</span>
+    <h2>Me manda as conversas, <em>só o texto</em></h2>
+    <p>Com elas a assistente aprende o seu jeito de falar, como você explica a Rota 1, a Rota 2 e o método, e as dúvidas que mais chegam. <b>Você não precisa gravar áudio explicando.</b> E a explicação da Rota fica mais encorpada, como você queria.</p>
+    <div class="passos">
+      <b>iPhone:</b> abre a conversa › toca no nome lá em cima › Exportar conversa › <b>Sem mídia</b> › manda pra mim no WhatsApp.<br>
+      <b>Android:</b> abre a conversa › ⋮ › Mais › Exportar conversa › <b>Sem mídia</b> › manda pra mim no WhatsApp.<br>
+      O WhatsApp exporta uma conversa por vez: escolhe as que mostram bem como você explica.
+    </div>
+    <p>Os dados ficam só comigo.</p>
+    <div class="opcoes" data-q="export" data-t="Conversas do WhatsApp">
+      <button type="button" data-v="vou mandar">Vou mandar</button>
+      <button type="button" data-v="prefiro não">Prefiro não</button>
+    </div>
+  </section>
+
+  <section class="bloco">
+    <span class="etq">4 · Teste da Silvia</span>
+    <h2>Conversa com a <em>assistente</em></h2>
+    <p>Entra em <a href="https://sistema.rbdigitalsites.com" target="_blank" rel="noopener">sistema.rbdigitalsites.com</a> com o seu PIN (te mando à parte) e abre a aba <b>Testar agente</b>. Escreve como se fosse um paciente.</p>
+    <div class="opcoes" data-q="teste" data-t="Teste da assistente">
+      <button type="button" data-v="testei e gostei">Testei e gostei</button>
+      <button type="button" data-v="testei, quero mudar algo">Testei, quero mudar algo</button>
+    </div>
+    <textarea data-para="teste" data-quando="testei, quero mudar algo" placeholder="O que você quer mudar?"></textarea>
+  </section>
+
+  <section class="bloco">
+    <span class="etq">5 · Quando perguntam o preço</span>
+    <h2>Preço logo ou <em>entender o caso</em> primeiro?</h2>
+    <p>Hoje a assistente entende o caso primeiro, puxa pro mapeamento e depois passa os valores que tem. <b>Minha sugestão: manter assim.</b></p>
+    <div class="opcoes" data-q="preco" data-t="Preço">
+      <button type="button" data-v="manter: entende o caso primeiro">Manter assim</button>
+      <button type="button" data-v="passar o preço logo">Passar o preço logo</button>
+    </div>
+    <p class="perg">Valores que a assistente ainda não tem</p>
+    <input type="text" data-livre="Valor do mapeamento funcional" placeholder="Mapeamento funcional: R$">
+    <input type="text" data-livre="Valor da Rota 2" placeholder="Rota 2: R$ (ou como você cobra)">
+    <input type="text" data-livre="Formas de pagamento e parcelamento" placeholder="Formas de pagamento e parcelamento">
+  </section>
+
+  <section class="bloco">
+    <span class="etq">6 · Agenda sem buraco</span>
+    <h2>Menos falta, como no <em>dia da chuva</em></h2>
+    <p>A assistente faz sozinha, pelo número da clínica, sem a equipe precisar lembrar.</p>
+    <p class="perg">a) Confirma na véspera, esperando resposta</p>
+    <p class="frase">"Amanhã 10h30 com a Gabriela. Confirma? Se o tempo atrapalhar, me responde que eu remarco."</p>
+    <p class="fica">Em 14/12 você desligou o lembrete da véspera. Isso é outra coisa: o paciente responde e a vaga não fica vazia.</p>
+    <div class="opcoes" data-q="confirma" data-t="Confirmação na véspera">
+      <button type="button" data-v="quero">Quero</button>
+      <button type="button" data-v="não quero">Não quero</button>
+    </div>
+    <div class="sub">
+      <p class="perg">b) Encaixe: sobrou horário, oferece pra quem tem sessão pra repor ou pediu horário antes</p>
+      <div class="opcoes" data-q="encaixe" data-t="Encaixe">
+        <button type="button" data-v="quero">Quero</button>
+        <button type="button" data-v="não quero">Não quero</button>
+      </div>
+    </div>
+    <div class="sub">
+      <p class="perg">c) Falta sem aviso: escreve no mesmo dia pra remarcar a reposição</p>
+      <div class="opcoes" data-q="falta" data-t="Falta sem aviso">
+        <button type="button" data-v="quero">Quero</button>
+        <button type="button" data-v="não quero">Não quero</button>
+      </div>
+    </div>
+    <div class="sub">
+      <p class="perg">d) Quem sumiu: pacote parado há 7 dias ganha uma mensagem</p>
+      <div class="opcoes" data-q="sumiu" data-t="Pacote parado há 7 dias">
+        <button type="button" data-v="quero">Quero</button>
+        <button type="button" data-v="não quero">Não quero</button>
+      </div>
+    </div>
+    <div class="sub">
+      <p class="perg">e) Justificativa de ausência com foto: o paciente manda o atestado pelo app?</p>
+      <div class="opcoes" data-q="atestado" data-t="Atestado pelo app">
+        <button type="button" data-v="sim">Sim</button>
+        <button type="button" data-v="não">Não</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco">
+    <span class="etq">7 · Lembretes de hoje</span>
+    <h2>Quem <em>manda</em> cada um?</h2>
+    <p class="perg">Aniversário</p>
+    <div class="opcoes" data-q="aniver" data-t="Aniversário">
+      <button type="button" data-v="automático pela assistente">Automático pela assistente</button>
+      <button type="button" data-v="botão como hoje">Botão como hoje</button>
+      <button type="button" data-v="tirar">Tirar</button>
+    </div>
+    <div class="sub">
+      <p class="perg">Boas-vindas</p>
+      <div class="opcoes" data-q="boasvindas" data-t="Boas-vindas">
+        <button type="button" data-v="automático pela assistente">Automático pela assistente</button>
+        <button type="button" data-v="botão como hoje">Botão como hoje</button>
+        <button type="button" data-v="tirar">Tirar</button>
+      </div>
+    </div>
+    <div class="sub">
+      <p class="perg">Pagamento a vencer</p>
+      <div class="opcoes" data-q="vencer" data-t="Pagamento a vencer">
+        <button type="button" data-v="automático pela assistente">Automático pela assistente</button>
+        <button type="button" data-v="botão como hoje">Botão como hoje</button>
+        <button type="button" data-v="tirar">Tirar</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco">
+    <span class="etq">8 · Avaliação no Google</span>
+    <h2>Pedir na hora em que o paciente <em>sente melhora</em></h2>
+    <p>Hoje o pedido sai na alta, com botão. <b>Minha sugestão:</b> automático depois da 3ª ou 4ª sessão e de novo na alta, só pra quem ainda não avaliou.</p>
+    <div class="opcoes" data-q="avaliacao" data-t="Pedido de avaliação">
+      <button type="button" data-v="pode ser assim">Pode ser assim</button>
+      <button type="button" data-v="só na alta">Só na alta</button>
+      <button type="button" data-v="não quero automático">Não quero automático</button>
+    </div>
+  </section>
+
+  <section class="bloco">
+    <span class="etq">9 · Etapa do paciente</span>
+    <h2>Avaliação › orçamento › tratamento › <em>alta</em></h2>
+    <p>Ou "não seguiu". Quem muda a etapa?</p>
+    <div class="opcoes" data-q="funil" data-t="Etapa do paciente">
+      <button type="button" data-v="automático pelo que acontece no app">Automático pelo que acontece no app</button>
+      <button type="button" data-v="a equipe muda na mão">A equipe muda na mão</button>
+      <button type="button" data-v="não vou usar">Não vou usar</button>
+    </div>
+  </section>
+
+  <section class="bloco">
+    <span class="etq">10 · Relatório</span>
+    <h2>De quanto em quanto tempo eu te <em>mando</em>?</h2>
+    <div class="opcoes" data-q="relatorio" data-t="Relatório">
+      <button type="button" data-v="toda semana">Toda semana</button>
+      <button type="button" data-v="a cada 15 dias">A cada 15 dias</button>
+      <button type="button" data-v="uma vez por mês">Uma vez por mês</button>
+    </div>
+  </section>
+
+  <section class="bloco">
+    <span class="etq">11 · Site</span>
+    <h2>O site novo <em>pode ir pro ar?</em></h2>
+    <p>Ele ainda não está no ar. Do jeito que vai: <a href="../final/" target="_blank" rel="noopener">ver o site final</a>.</p>
+    <div class="opcoes" data-q="site" data-t="Site">
+      <button type="button" data-v="pode publicar">Pode publicar</button>
+      <button type="button" data-v="falta algo">Falta algo</button>
+    </div>
+    <textarea data-para="site" data-quando="falta algo" placeholder="O que falta?"></textarea>
+  </section>
+
+  <section class="bloco">
+    <span class="etq">12 · Investimento</span>
+    <h2>Só o atendimento automático <em>é cobrado</em></h2>
+    <p>O app e o site são presente meu.</p>
+    <ul class="precos">
+      <li><span>Até 100 conversas por mês</span><b>R$ 299/mês</b></li>
+      <li><span>Até 300 conversas por mês</span><b>R$ 699/mês</b></li>
+    </ul>
+    <p class="fica">"Conversa" é um paciente diferente que escreve no mês.</p>
+    <div class="opcoes" data-q="plano" data-t="Atendimento automático">
+      <button type="button" data-v="até 100 conversas">100</button>
+      <button type="button" data-v="até 300 conversas">300</button>
+      <button type="button" data-v="quero conversar">Quero conversar</button>
+    </div>
+  </section>
+</div>
+
+<div class="rodape"><div class="wrap">
+  <button type="button" id="enviar" disabled>Toque numa resposta pra enviar</button>
+  <small>Abre o WhatsApp com a mensagem pronta pra mim. O que você não responder fica como está.</small>
+</div></div>
+
+<script>
+(function () {
+  var CHAVE = "dg-dezembro-v1", ZAP = "5511964181170";
+  var R = {};
+  try { R = JSON.parse(localStorage.getItem(CHAVE) || "{}") || {}; } catch (e) { R = {}; }
+  function salva() { try { localStorage.setItem(CHAVE, JSON.stringify(R)); } catch (e) {} }
+  var grupos = [].slice.call(document.querySelectorAll(".opcoes"));
+  var campos = [].slice.call(document.querySelectorAll("[data-para]"));
+  var livres = [].slice.call(document.querySelectorAll("[data-livre]"));
+  var btn = document.getElementById("enviar");
+
+  function pinta() {
+    grupos.forEach(function (g) {
+      g.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", R[g.dataset.q] === b.dataset.v ? "true" : "false"); });
+    });
+    campos.forEach(function (c) { c.hidden = R[c.dataset.para] !== c.dataset.quando; });
+    var n = grupos.filter(function (g) { return R[g.dataset.q]; }).length
+      + livres.filter(function (c) { return (R["livre:" + c.dataset.livre] || "").trim(); }).length;
+    btn.disabled = n === 0;
+    btn.textContent = n ? "Enviar no WhatsApp (" + n + (n === 1 ? " resposta)" : " respostas)") : "Toque numa resposta pra enviar";
+  }
+
+  grupos.forEach(function (g) {
+    g.addEventListener("click", function (ev) {
+      var b = ev.target.closest("button"); if (!b) return;
+      R[g.dataset.q] = R[g.dataset.q] === b.dataset.v ? "" : b.dataset.v; salva(); pinta();
+      campos.forEach(function (c) { if (c.dataset.para === g.dataset.q && !c.hidden) c.focus(); });
+    });
+  });
+  campos.forEach(function (c) {
+    c.value = R["txt:" + c.dataset.para] || "";
+    c.addEventListener("input", function () { R["txt:" + c.dataset.para] = c.value; salva(); });
+  });
+  livres.forEach(function (c) {
+    c.value = R["livre:" + c.dataset.livre] || "";
+    c.addEventListener("input", function () { R["livre:" + c.dataset.livre] = c.value; salva(); pinta(); });
+  });
+
+  function mensagem() {
+    var l = ["Roberto, minhas respostas de dezembro:", ""];
+    grupos.forEach(function (g) {
+      var v = R[g.dataset.q]; if (!v) return;
+      var txt = campos.filter(function (c) { return c.dataset.para === g.dataset.q && !c.hidden; }).map(function (c) { return c.value.trim(); }).filter(Boolean)[0];
+      l.push("• " + g.dataset.t + ": " + v + (txt ? " (" + txt + ")" : "") + ".");
+    });
+    livres.forEach(function (c) { var v = (R["livre:" + c.dataset.livre] || "").trim(); if (v) l.push("• " + c.dataset.livre + ": " + v); });
+    l.push("", "O resto fica como está.");
+    return l.join("\n");
+  }
+  btn.addEventListener("click", function () {
+    if (btn.disabled) return;
+    location.href = "https://wa.me/" + ZAP + "?text=" + encodeURIComponent(mensagem());
+  });
+  pinta();
+})();
+</script>
+</body>
+</html>
